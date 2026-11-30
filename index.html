@@ -80,6 +80,12 @@
   .featured .tag { background: var(--on-accent); color: #3730a3; }
   .featured { box-shadow: var(--lift-featured); }
 
+  /* Building: the whole card is grayed out with reflection */
+  .building { background: var(--gray-bg); border-color: var(--gray-border); box-shadow: var(--recess); } /* inset shadow makes idea cards look pressed in */
+  .building h2, .building p, .building a { color: var(--gray-ink); }
+  .building a { font-weight: 400; text-decoration: none; }
+  .building .tag { background: var(--gray-tag-bg); color: var(--gray-tag-ink); }
+
   /* Idea: the whole card is grayed out */
   .idea { background: var(--gray-bg); border-color: var(--gray-border); box-shadow: var(--recess); } /* inset shadow makes idea cards look pressed in */
   .idea h2, .idea p, .idea a { color: var(--gray-ink); }
@@ -176,14 +182,14 @@
       <p class="reflection"><strong>Reflection:</strong> Got practice working with an existing codebase with established conventions and developer requirements. Started putting more effort into verifying Claude output since the product was not for my own personal use. Should have picked a larger issue to more easily divide development work.</p>
     </article>
 
-    <article class="card idea">
+    <article class="card building">
       <div class="card-head">
         <h2>Artifact 5: A Pantry/Cooking Assistant App</h2>
-        <span class="tag">Idea</span>
+        <span class="tag">Building</span>
       </div>
-      <p>A mobile application that will let users track what food they have and its expiration dates, remind them when things are about to go bad, and recommend recipes to make with those ingredients.</p>
+      <p>A web app that is hosted for users to access across multiple devices. Will allow users to login and submit data to a database rather than storing it in the browser. Considering using OAuth/OpenID and Firebase.</p>
       <a href="https://github.com/MitchellCodes/PantryApp">Link to repo</a>
-      <p class="reflection"><strong>Reflection:</strong> Written after I finish this artifact.</p>
+      <p class="reflection"><strong>Reflection:</strong> Feature schedule developed in PLAN.md, workflow, conventions, and stack decisions in CLAUDE.md. Since the scope of this project is large enough, development is split across multiple sessions to manage context.</p>
     </article>
 
   </main>
